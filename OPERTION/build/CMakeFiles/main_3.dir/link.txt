@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/main_3.dir/scr/main.cpp.o CMakeFiles/main_3.dir/tools/add.cpp.o CMakeFiles/main_3.dir/tools/divide.cpp.o CMakeFiles/main_3.dir/tools/mutiply.cpp.o CMakeFiles/main_3.dir/tools/substract.cpp.o -o main_3 

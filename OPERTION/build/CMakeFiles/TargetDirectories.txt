@@ -1,3 +1,0 @@
-/home/xiaolin/cpp/OPERTION/build/CMakeFiles/main_3.dir
-/home/xiaolin/cpp/OPERTION/build/CMakeFiles/edit_cache.dir
-/home/xiaolin/cpp/OPERTION/build/CMakeFiles/rebuild_cache.dir
